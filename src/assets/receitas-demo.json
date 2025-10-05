@@ -1,0 +1,118 @@
+[
+  {
+    "id": "r1",
+    "title": "Bolo de Banana Integral (Sem glúten opcional)",
+    "ingredients": [
+      "3 bananas maduras",
+      "2 ovos",
+      "1 xícara de farinha de aveia",
+      "1/2 xícara de mel ou xarope de agave",
+      "1/4 xícara de óleo de coco",
+      "1 colher de sopa de fermento em pó"
+    ],
+    "instructions": "Preaqueça o forno a 180ºC.\nAmasse as bananas e misture com ovos, óleo e mel.\nAdicione a farinha e o fermento, misture até homogeneizar.\nAsse por 35-40 minutos ou até dourar.",
+    "tags": ["Sobremesas", "Sem açúcares (se usar xarope)", "Integral"],
+    "steps": [
+      { "text": "Preparar massa", "time": 10 },
+      { "text": "Assar no forno", "time": 40 }
+    ],
+    "totalTime": 50,
+    "author": "demo"
+  },
+  {
+    "id": "r2",
+    "title": "Sopa de Abóbora com Gengibre",
+    "ingredients": [
+      "1 kg de abóbora em cubos",
+      "1 cebola",
+      "2 dentes de alho",
+      "1 pedaço de gengibre (2 cm)",
+      "Caldo de legumes",
+      "Sal e pimenta"
+    ],
+    "instructions": "Refogue cebola, alho e gengibre.\nAdicione a abóbora e cubra com caldo de legumes.\nCozinhe por 25-30 minutos e bata no liquidificador.\nAcerte sal e sirva quente.",
+    "tags": ["Sem glúten", "Aquecedor", "Entrada"],
+    "steps": [
+      { "text": "Refogar aromáticos", "time": 8 },
+      { "text": "Cozinhar a abóbora", "time": 30 }
+    ],
+    "totalTime": 38,
+    "author": "demo"
+  },
+  {
+    "id": "r3",
+    "title": "Panquecas de Aveia (Sem glúten)",
+    "ingredients": [
+      "1 xícara de aveia sem glúten",
+      "1 banana",
+      "1 ovo",
+      "1/2 xícara de leite vegetal",
+      "1 colher de sopa de fermento"
+    ],
+    "instructions": "Bata todos os ingredientes no liquidificador até formar uma massa homogênea.\nAqueça uma frigideira antiaderente e coloque porções da massa.\nCozinhe 2-3 minutos de cada lado.",
+    "tags": ["Café da manhã", "Sem glúten"],
+    "steps": [
+      { "text": "Preparar massa", "time": 5 },
+      { "text": "Cozinhar panquecas", "time": 10 }
+    ],
+    "totalTime": 15,
+    "author": "demo"
+  },
+  {
+    "id": "r4",
+    "title": "Salada de Quinoa com Legumes",
+    "ingredients": [
+      "1 xícara de quinoa",
+      "1 pepino",
+      "1 tomate",
+      "1/2 cebola roxa",
+      "Salsinha",
+      "Azeite, limão, sal"
+    ],
+    "instructions": "Cozinhe a quinoa conforme instruções da embalagem.\nPique os legumes e misture à quinoa fria.\nTempere com azeite, limão e salsinha.",
+    "tags": ["Sem glúten", "Vegan", "Almoço"],
+    "steps": [
+      { "text": "Cozinhar quinoa", "time": 15 },
+      { "text": "Montar salada", "time": 5 }
+    ],
+    "totalTime": 20,
+    "author": "demo"
+  },
+  {
+    "id": "r5",
+    "title": "Mousse de Chocolate Vegano (Sem açúcares)",
+    "ingredients": [
+      "1 xícara de creme de coco",
+      "1/2 xícara de cacau em pó",
+      "2 colheres de sopa de xarope de agave",
+      "1 colher de chá de essência de baunilha"
+    ],
+    "instructions": "Misture todos os ingredientes até ficar cremoso.\nLeve à geladeira por 2 horas antes de servir.",
+    "tags": ["Sobremesas", "Sem açúcares", "Vegan"],
+    "steps": [
+      { "text": "Preparar mousse", "time": 10 },
+      { "text": "Geladeira", "time": 120 }
+    ],
+    "totalTime": 130,
+    "author": "demo"
+  },
+  {
+    "id": "r6",
+    "title": "Molho de Tomate Caseiro (Sem conservantes)",
+    "ingredients": [
+      "1 kg de tomates maduros",
+      "1 cebola",
+      "2 dentes de alho",
+      "Manjericão",
+      "Sal e azeite"
+    ],
+    "instructions": "Pique os tomates e refogue cebola e alho.\nCozinhe os tomates por 30 minutos e bata se preferir mais liso.\nAcerte temperos e sirva com massas ou guarde em pote esterilizado.",
+    "tags": ["Molhos", "Sem conservantes"],
+    "steps": [
+      { "text": "Refogar base", "time": 10 },
+      { "text": "Cozinhar molho", "time": 30 }
+    ],
+    "totalTime": 40,
+    "author": "demo"
+  }
+]
